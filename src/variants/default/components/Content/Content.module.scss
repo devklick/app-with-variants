@@ -1,8 +1,9 @@
 @use "sass:map";
-@use "~/variants/default/variables" as vars;
+@use "~/theme/tokens" as vars;
 
 $content-vars: map.get(vars.$tokens, content);
 .content {
     height: map.get($content-vars, height);
+    width: map.get($content-vars, width);
     background-color: map.get($content-vars, background-color);
 }

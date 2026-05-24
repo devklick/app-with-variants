@@ -1,0 +1,18 @@
+@use "sass:map";
+@use "~/theme/tokens" as *;
+
+/*
+    In theory, since this is a private component, we dont actually need to follow
+    the same pattern of defining tokens as a map, importing the map, and getting 
+    the values from the map; we could just write basic CSS/SCSS.
+
+    However, consistency is valuable (although at the cost of complexity).
+*/
+
+$sidebar: map.get($tokens, sidebar);
+
+.sidebar {
+    width: map.get($sidebar, "width");
+    height: map.get($sidebar, "height");
+    background-color: map.get($sidebar, "background-color");
+}

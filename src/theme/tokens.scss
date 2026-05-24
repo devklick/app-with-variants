@@ -1,0 +1,11 @@
+/*
+    This file is responsible for importing the default tokens map, importing the
+    override tokens map, and merging the two. The merged tokens are exposed via 
+    the $tokens map.
+*/
+@use "sass:map";
+
+@use "./defaults" as defaults;
+@use "@variant/overrides" as overrides;
+
+$tokens: map.deep-merge(defaults.$defaults, overrides.$overrides);

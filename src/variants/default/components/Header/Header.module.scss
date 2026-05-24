@@ -1,5 +1,5 @@
 @use "sass:map";
-@use "~/variants/default/variables" as vars;
+@use "~/theme/tokens" as vars;
 
 $header-vars: map.get(vars.$tokens, header);
 

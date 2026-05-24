@@ -1,5 +1,9 @@
-@use "./components/Header/Header.variables.scss" as header;
+@use "./components/Header/Header.tokens.scss" as *;
+@use "./components/AppLayout/AppLayout.tokens.scss" as *;
+@use "./components/Sidebar/Sidebar.tokens.scss" as *;
 
 $overrides: (
-    header: header.$header
+    header: $header,
+    app-layout: $app-layout,
+    sidebar: $sidebar
 );

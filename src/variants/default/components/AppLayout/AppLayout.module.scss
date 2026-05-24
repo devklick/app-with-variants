@@ -1,5 +1,5 @@
 @use "sass:map";
-@use "~/variants/default/variables" as vars;
+@use "~/theme/tokens" as vars;
 
 $app-layout-vars: map.get(vars.$tokens, app-layout);
 
@@ -8,5 +8,4 @@ $app-layout-vars: map.get(vars.$tokens, app-layout);
     flex-direction: map.get($app-layout-vars, flex-direction);
     width: map.get($app-layout-vars, width);
     height: map.get($app-layout-vars, height);
-    gap: map.get($app-layout-vars, gap);
 }

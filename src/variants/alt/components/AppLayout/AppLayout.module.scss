@@ -1,0 +1,28 @@
+@use "sass:map";
+
+@use "~/theme/tokens" as *;
+
+/*
+    We have a custom module to apply styles, since our custom component has a
+    different structure.
+
+    We still import the tokens in the same way.
+*/
+
+$app-layout-vars: map.get($tokens, app-layout);
+
+// Nested elements have tokens inside a nested map
+$app-layout-container-vars: map.get($app-layout-vars, container);
+
+.app-layout {
+    display: map.get($app-layout-vars, display);
+    flex-direction: map.get($app-layout-vars, flex-direction);
+
+    &__container {
+        width: map.get($app-layout-container-vars, width);
+        display: map.get($app-layout-container-vars, display);
+        flex-direction: map.get($app-layout-container-vars, flex-direction);
+        justify-content: map.get($app-layout-container-vars, justify-content);
+        align-items: map.get($app-layout-container-vars, align-items);
+    }
+}

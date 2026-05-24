@@ -1,0 +1,14 @@
+/*
+    This file is responsible for importing all the default component tokens
+    and exposing them via a map called $defaults.
+*/
+
+@use "~/variants/default/components/Header/Header.tokens.scss" as *;
+@use "~/variants/default/components/Content/Content.tokens.scss" as *;
+@use "~/variants/default/components/AppLayout/AppLayout.tokens.scss" as *;
+
+$defaults: (
+    header: $header,
+    content: $content,
+    app-layout: $app-layout
+);
