@@ -1,0 +1,5 @@
+@use "./components/Header/Header.variables.scss" as header;
+
+$overrides: (
+    header: header.$header
+);

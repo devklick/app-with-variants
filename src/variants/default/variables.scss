@@ -1,3 +1,15 @@
-@forward "./components/Header/Header.variables.scss";
-@forward "./components/Content/Content.variables.scss";
-@forward "./components/AppLayout/AppLayout.variables.scss";
+@use "sass:map";
+
+@use "./components/Header/Header.variables.scss" as header;
+@use "./components/Content/Content.variables.scss" as content;
+@use "./components/AppLayout/AppLayout.variables.scss" as app-layout;
+
+@use "@variant/overrides" as overrides;
+
+$defaults: (
+    header: header.$header,
+    content: content.$content,
+    app-layout: app-layout.$app-layout
+);
+
+$tokens: map.deep-merge($defaults, overrides.$overrides);

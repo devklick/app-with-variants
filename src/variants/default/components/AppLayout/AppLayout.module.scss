@@ -1,10 +1,12 @@
 @use "sass:map";
-@use "@variant/variables" as vars;
+@use "~/variants/default/variables" as vars;
+
+$app-layout-vars: map.get(vars.$tokens, app-layout);
 
 .app-layout {
-    display: map.get(vars.$app-layout, display);
-    flex-direction: map.get(vars.$app-layout, flex-direction);
-    width: map.get(vars.$app-layout, width);
-    height: map.get(vars.$app-layout, height);
-    gap: map.get(vars.$app-layout, gap);
+    display: map.get($app-layout-vars, display);
+    flex-direction: map.get($app-layout-vars, flex-direction);
+    width: map.get($app-layout-vars, width);
+    height: map.get($app-layout-vars, height);
+    gap: map.get($app-layout-vars, gap);
 }
