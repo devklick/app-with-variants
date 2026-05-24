@@ -28,6 +28,6 @@ npm run variant:create some-new-variant
 ```
 
 ### Other docs
-- [`./src/theme/readme.md`](./src/theme/readme.md)
-- [`./src/variants/readme.md`](./src/variants/readme.md)
-- [`./src/variants/empty/readme.md`](./src/variants/empty/readme.md)
+- [`./src/theme/`](./src/theme/)
+- [`./src/variants/`](./src/variants/)
+- [`./src/variants/empty/`](./src/variants/empty/)
