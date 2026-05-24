@@ -1,0 +1,5 @@
+@use "./components/Header/Header.variables.scss" as header;
+
+@forward "~/variants/default/variables.scss" with (
+    $header: header.$header
+);

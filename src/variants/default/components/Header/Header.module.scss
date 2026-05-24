@@ -1,0 +1,11 @@
+@use "sass:map";
+@use "@variant/variables" as vars;
+
+.header {
+    height: map.get(vars.$header, height);
+    width: map.get(vars.$header, width);
+    background-color: map.get(vars.$header, background-color);
+    display: map.get(vars.$header, display);
+    align-items: map.get(vars.$header, align-items);
+    justify-content: map.get(vars.$header, justify-content);
+}

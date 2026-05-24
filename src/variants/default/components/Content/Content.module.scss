@@ -1,0 +1,7 @@
+@use "sass:map";
+@use "@variant/variables" as vars;
+
+.content {
+    height: map.get(vars.$content, height);
+    background-color: map.get(vars.$content, background-color);
+}
